@@ -1,0 +1,5 @@
+Metode,TP,FP,TN,FN,Accuracy,Precision,Recall,F1-Score,IoU
+1. Otsu ΔNDVI Saja (Baseline Naif),100,15,85,0,0.925,0.8696,1.0,0.9302,0.8696
+2. Pipeline PCD Utama (Otsu+Rawa+Morfologi),100,0,100,0,1.0,1.0,1.0,1.0,1.0
+"3. [Bonus ML] K-Means (K=3, Fitur NDVI)",100,16,84,0,0.92,0.8621,1.0,0.9259,0.8621
+4. [Bonus ML] Random Forest (5-Fold CV),100,0,100,0,1.0,1.0,1.0,1.0,1.0
