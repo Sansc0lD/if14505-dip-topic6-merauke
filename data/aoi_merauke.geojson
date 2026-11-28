@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "AOI_FoodEstate_Merauke_Kelompok1_Wanam_Ilwayab",
+  "name": "AOI_FoodEstate_Merauke_Distrik_Kurik",
   "crs": {
     "type": "name",
     "properties": {
@@ -11,10 +11,10 @@
     {
       "type": "Feature",
       "properties": {
-        "nama_aoi": "Klaster Barat - Koridor Wanam & Distrik Ilwayab",
+        "nama_aoi": "Distrik Kurik, Kabupaten Merauke",
         "kabupaten": "Merauke",
         "provinsi": "Papua Selatan",
-        "kelompok": "Kelompok 1 (Topik 6)",
+        "kelompok": "Kelompok Topik 6 — Wilayah Distrik Kurik",
         "topik": "Pembukaan Lahan Food Estate Merauke (2024 vs 2026)",
         "crs_analisis": "EPSG:32754",
         "resolusi_m": 10,
@@ -22,17 +22,17 @@
         "luas_aoi_km2": 256.0,
         "luas_aoi_ha": 25600.0,
         "periode_studi": "Agustus-Oktober 2024 vs Agustus-Oktober 2026",
-        "catatan": "Batas AOI <= 20 x 20 km sesuai Ketentuan Akuisisi C.1; terpisah secara spasial dari AOI Kelompok 2 (Kurik/Tanah Miring)"
+        "catatan": "Batas AOI awal Distrik Kurik (<= 20 x 20 km sesuai Ketentuan C.1); terpisah dari wilayah pembanding Wanam-Ilwayab"
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
-            [140.0, -7.9],
-            [140.145, -7.9],
-            [140.145, -7.755],
-            [140.0, -7.755],
-            [140.0, -7.9]
+            [140.28, -8.3],
+            [140.425, -8.3],
+            [140.425, -8.155],
+            [140.28, -8.155],
+            [140.28, -8.3]
           ]
         ]
       }

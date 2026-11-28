@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "name": "AOI_Pembanding_Wanam_Ilwayab_Arsip",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_aoi": "Arsip Pembanding - Koridor Wanam & Distrik Ilwayab",
+        "kabupaten": "Merauke",
+        "provinsi": "Papua Selatan",
+        "status": "Arsip pembanding non-tumpang-tindih (wilayah utama proyek ini adalah Distrik Kurik)",
+        "crs_analisis": "EPSG:32754",
+        "resolusi_m": 10,
+        "luas_aoi_km2": 256.0,
+        "luas_aoi_ha": 25600.0,
+        "catatan": "Disimpan sebagai arsip batas wilayah pembanding untuk memastikan AOI Distrik Kurik tidak tumpang tindih dengan kelompok lain sesuai Aturan B.1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [140.0, -7.9],
+            [140.145, -7.9],
+            [140.145, -7.755],
+            [140.0, -7.755],
+            [140.0, -7.9]
+          ]
+        ]
+      }
+    }
+  ]
+}
