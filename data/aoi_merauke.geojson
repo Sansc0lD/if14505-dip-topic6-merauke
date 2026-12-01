@@ -18,11 +18,11 @@
         "topik": "Pembukaan Lahan Food Estate Merauke (2024 vs 2026)",
         "crs_analisis": "EPSG:32754",
         "resolusi_m": 10,
-        "ukuran_piksel_est": "1600 x 1600",
-        "luas_aoi_km2": 256.0,
-        "luas_aoi_ha": 25600.0,
-        "periode_studi": "Agustus-Oktober 2024 vs Agustus-Oktober 2026",
-        "catatan": "Batas AOI awal Distrik Kurik (<= 20 x 20 km sesuai Ketentuan C.1); terpisah dari wilayah pembanding Wanam-Ilwayab"
+        "ukuran_piksel_est": "1607 x 1601",
+        "luas_aoi_km2": 257.28,
+        "luas_aoi_ha": 25728.07,
+        "periode_studi": "Musim Kemarau 2024 (2024-06-20) vs Musim Kemarau 2026 (2026-09-08)",
+        "catatan": "Batas AOI final Distrik Kurik (16.01 x 16.07 km <= 20 x 20 km sesuai Ketentuan C.1); terverifikasi menangkap bukaan lahan baru 2024-2026 dan terpisah dari wilayah pembanding Wanam-Ilwayab"
       },
       "geometry": {
         "type": "Polygon",

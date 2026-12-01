@@ -1,6 +1,6 @@
 Metode Filter Spasial,PSNR vs Acuan (dB),Rasio Ketajaman Tepi
-Tanpa Filter (Berderau),27.98,1.697
-Box Blur (3x3),32.89,0.899
-Gaussian Blur (3x3),33.39,1.036
-Median Filter (3x3),36.2,0.766
-Bilateral Filter (d=5),28.2,1.074
+Tanpa Filter (Berderau),26.48,1.439
+Box Blur (3x3),34.13,0.906
+Gaussian Blur (3x3),33.78,1.01
+Median Filter (3x3),38.08,0.806
+Bilateral Filter (d=5),26.69,1.065
