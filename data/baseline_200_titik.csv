@@ -1,201 +1,201 @@
 id_titik,row,col,lon,lat,kelas_label,nama_kelas,sumber_verifikasi
-1,651,504,140.37135,-8.272994,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-2,303,612,140.390925,-8.209919,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-3,674,125,140.302656,-8.277163,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-4,229,323,140.338544,-8.196506,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-5,417,531,140.376244,-8.230581,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-6,165,181,140.312806,-8.184906,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-7,520,605,140.389656,-8.24925,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-8,240,191,140.314619,-8.1985,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-9,287,201,140.316431,-8.207019,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-10,244,273,140.329481,-8.199225,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-11,289,213,140.318606,-8.207381,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-12,272,295,140.333469,-8.2043,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-13,162,136,140.30465,-8.184362,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-14,589,367,140.346519,-8.261756,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-15,321,559,140.381319,-8.213181,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-16,168,343,140.342169,-8.18545,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-17,168,444,140.360475,-8.18545,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-18,428,505,140.371531,-8.232575,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-19,178,227,140.321144,-8.187262,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-20,586,388,140.350325,-8.261213,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-21,143,354,140.344163,-8.180919,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-22,220,304,140.3351,-8.194875,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-23,631,506,140.371713,-8.269369,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-24,227,145,140.306281,-8.196144,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-25,172,340,140.341625,-8.186175,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-26,78,498,140.370262,-8.169137,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-27,652,688,140.4047,-8.273175,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-28,390,479,140.366819,-8.225687,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-29,176,229,140.321506,-8.1869,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-30,269,148,140.306825,-8.203756,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-31,265,350,140.343437,-8.203031,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-32,273,342,140.341988,-8.204481,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-33,384,454,140.362288,-8.2246,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-34,275,284,140.331475,-8.204844,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-35,425,481,140.367181,-8.232031,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-36,85,302,140.334738,-8.170406,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-37,207,520,140.37425,-8.192519,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-38,225,174,140.311538,-8.195781,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-39,274,288,140.3322,-8.204662,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-40,406,471,140.365369,-8.228587,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-41,666,500,140.370625,-8.275713,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-42,641,455,140.362469,-8.271181,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-43,173,156,140.308275,-8.186356,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-44,581,390,140.350687,-8.260306,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-45,290,606,140.389837,-8.207562,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-46,244,287,140.332019,-8.199225,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-47,246,318,140.337637,-8.199587,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-48,489,685,140.404156,-8.243631,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-49,418,519,140.374069,-8.230763,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-50,286,584,140.38585,-8.206838,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-51,676,737,140.413581,-8.277525,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-52,280,195,140.315344,-8.20575,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-53,146,338,140.341262,-8.181463,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-54,151,281,140.330931,-8.182369,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-55,342,515,140.373344,-8.216988,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-56,619,394,140.351413,-8.267194,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-57,473,658,140.399263,-8.240731,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-58,135,295,140.333469,-8.179469,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-59,280,281,140.330931,-8.20575,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-60,361,458,140.363012,-8.220431,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-61,219,506,140.371713,-8.194694,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-62,662,645,140.396906,-8.274987,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-63,349,509,140.372256,-8.218256,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-64,200,467,140.364644,-8.19125,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-65,392,469,140.365006,-8.22605,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-66,633,535,140.376969,-8.269731,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-67,469,669,140.401256,-8.240006,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-68,657,650,140.397813,-8.274081,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-69,181,455,140.362469,-8.187806,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-70,615,660,140.399625,-8.266469,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-71,198,147,140.306644,-8.190888,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-72,476,588,140.386575,-8.241275,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-73,136,148,140.306825,-8.17965,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-74,495,655,140.398719,-8.244719,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-75,204,449,140.361381,-8.191975,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-76,384,423,140.356669,-8.2246,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-77,412,492,140.369175,-8.229675,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-78,436,668,140.401075,-8.234025,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-79,329,638,140.395638,-8.214631,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-80,374,254,140.326038,-8.222788,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-81,670,131,140.303744,-8.276438,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-82,188,142,140.305737,-8.189075,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-83,630,479,140.366819,-8.269188,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-84,332,579,140.384944,-8.215175,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-85,234,142,140.305737,-8.197413,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-86,264,193,140.314981,-8.20285,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-87,687,719,140.410319,-8.279519,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-88,285,609,140.390381,-8.206656,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-89,673,458,140.363012,-8.276981,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-90,498,681,140.403431,-8.245263,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-91,140,566,140.382587,-8.180375,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-92,74,412,140.354675,-8.168412,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-93,618,662,140.399988,-8.267012,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-94,236,280,140.33075,-8.197775,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-95,187,342,140.341988,-8.188894,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-96,284,570,140.383313,-8.206475,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-97,165,485,140.367906,-8.184906,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-98,415,450,140.361563,-8.230219,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-99,182,336,140.3409,-8.187988,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-100,436,479,140.366819,-8.234025,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-101,586,59,140.290694,-8.261213,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-102,250,794,140.423913,-8.200312,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-103,358,558,140.381137,-8.219888,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-104,308,143,140.305919,-8.210825,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-105,242,437,140.359206,-8.198863,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-106,718,134,140.304288,-8.285138,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-107,399,391,140.350869,-8.227319,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-108,401,794,140.423913,-8.227681,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-109,388,323,140.338544,-8.225325,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-110,79,51,140.289244,-8.169319,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-111,544,718,140.410138,-8.2536,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-112,597,623,140.392919,-8.263206,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-113,386,207,140.317519,-8.224963,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-114,140,491,140.368994,-8.180375,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-115,547,235,140.322594,-8.254144,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-116,441,479,140.366819,-8.234931,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-117,53,407,140.353769,-8.164606,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-118,524,375,140.347969,-8.249975,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-119,578,481,140.367181,-8.259763,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-120,759,10,140.281813,-8.292569,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-121,504,535,140.376969,-8.24635,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-122,312,461,140.363556,-8.21155,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-123,538,658,140.399263,-8.252512,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-124,292,361,140.345431,-8.207925,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-125,404,626,140.393462,-8.228225,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-126,293,89,140.296131,-8.208106,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-127,94,197,140.315706,-8.172038,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-128,497,484,140.367725,-8.245081,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-129,632,8,140.28145,-8.26955,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-130,472,791,140.423369,-8.24055,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-131,280,14,140.282537,-8.20575,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-132,272,642,140.396363,-8.2043,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-133,358,77,140.293956,-8.219888,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-134,604,97,140.297581,-8.264475,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-135,103,143,140.305919,-8.173669,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-136,89,491,140.368994,-8.171131,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-137,572,606,140.389837,-8.258675,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-138,95,177,140.312081,-8.172219,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-139,49,176,140.3119,-8.163881,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-140,550,772,140.419925,-8.254688,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-141,452,446,140.360838,-8.236925,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-142,622,211,140.318244,-8.267738,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-143,293,799,140.424819,-8.208106,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-144,476,239,140.323319,-8.241275,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-145,41,753,140.416481,-8.162431,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-146,403,565,140.382406,-8.228044,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-147,701,294,140.333288,-8.282056,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-148,795,625,140.393281,-8.299094,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-149,673,192,140.3148,-8.276981,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-150,246,468,140.364825,-8.199587,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-151,194,247,140.324769,-8.190162,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-152,641,747,140.415394,-8.271181,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-153,20,559,140.381319,-8.158625,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-154,763,140,140.305375,-8.293294,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-155,470,196,140.315525,-8.240187,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-156,749,409,140.354131,-8.290756,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-157,667,791,140.423369,-8.275894,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-158,42,670,140.401438,-8.162612,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-159,509,256,140.3264,-8.247256,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-160,217,705,140.407781,-8.194331,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-161,542,313,140.336731,-8.253238,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-162,19,135,140.304469,-8.158444,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-163,503,548,140.379325,-8.246169,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-164,515,431,140.358119,-8.248344,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-165,344,106,140.299213,-8.21735,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-166,671,792,140.42355,-8.276619,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-167,749,679,140.403069,-8.290756,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-168,723,716,140.409775,-8.286044,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-169,790,786,140.422463,-8.298188,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-170,277,464,140.3641,-8.205206,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-171,703,0,140.28,-8.282419,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-172,295,410,140.354313,-8.208469,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-173,606,99,140.297944,-8.264838,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-174,772,545,140.378781,-8.294925,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-175,170,773,140.420106,-8.185812,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-176,430,141,140.305556,-8.232938,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-177,416,113,140.300481,-8.2304,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-178,177,666,140.400712,-8.187081,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-179,194,593,140.387481,-8.190162,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-180,423,151,140.307369,-8.231669,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-181,392,193,140.314981,-8.22605,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-182,164,633,140.394731,-8.184725,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-183,405,153,140.307731,-8.228406,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-184,421,156,140.308275,-8.231306,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-185,191,630,140.394188,-8.189619,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-186,367,127,140.303019,-8.221519,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-187,179,622,140.392738,-8.187444,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-188,367,144,140.3061,-8.221519,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-189,155,652,140.398175,-8.183094,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-190,442,149,140.307006,-8.235112,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-191,405,121,140.301931,-8.228406,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-192,382,137,140.304831,-8.224237,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-193,416,171,140.310994,-8.2304,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-194,192,696,140.40615,-8.1898,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-195,194,655,140.398719,-8.190162,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-196,405,105,140.299031,-8.228406,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-197,421,185,140.313531,-8.231306,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-198,432,189,140.314256,-8.2333,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-199,184,700,140.406875,-8.18835,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
-200,173,609,140.390381,-8.186356,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR Kurik & GT Simulasi
+1,709,809,140.35327,-8.218973,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+2,505,965,140.367399,-8.200566,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+3,503,1023,140.372651,-8.200386,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+4,1436,307,140.307804,-8.284571,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+5,576,996,140.370206,-8.206973,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+6,814,575,140.332077,-8.228447,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+7,600,378,140.314235,-8.209138,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+8,1120,902,140.361693,-8.256058,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+9,1025,739,140.34693,-8.247486,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+10,1232,281,140.30545,-8.266164,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+11,1441,364,140.312967,-8.285022,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+12,592,1089,140.378629,-8.208416,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+13,1476,80,140.287245,-8.28818,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+14,686,431,140.319035,-8.216898,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+15,1049,1064,140.376365,-8.249652,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+16,1108,346,140.311337,-8.254975,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+17,1519,1477,140.41377,-8.29206,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+18,1089,454,140.321118,-8.253261,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+19,813,687,140.34222,-8.228357,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+20,1440,739,140.34693,-8.284932,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+21,1375,672,140.340862,-8.279067,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+22,1421,642,140.338145,-8.283217,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+23,607,1018,140.372199,-8.20977,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+24,613,1081,140.377904,-8.210311,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+25,1412,553,140.330084,-8.282405,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+26,1009,946,140.365678,-8.246042,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+27,533,450,140.320756,-8.203093,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+28,1461,336,140.310431,-8.286826,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+29,1116,1309,140.398554,-8.255697,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+30,175,1441,140.410509,-8.17079,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+31,1150,1290,140.396833,-8.258765,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+32,1085,914,140.36278,-8.2529,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+33,1107,1326,140.400094,-8.254885,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+34,290,1514,140.417121,-8.181167,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+35,1025,596,140.333979,-8.247486,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+36,477,461,140.321752,-8.19804,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+37,1020,800,140.352455,-8.247035,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+38,561,1015,140.371927,-8.205619,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+39,778,995,140.370116,-8.225199,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+40,852,616,140.33579,-8.231876,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+41,185,1456,140.411868,-8.171693,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+42,1093,760,140.348832,-8.253622,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+43,622,896,140.361149,-8.211123,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+44,1123,1167,140.385693,-8.256329,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+45,578,976,140.368395,-8.207153,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+46,556,856,140.357527,-8.205168,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+47,676,794,140.351911,-8.215996,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+48,1103,537,140.328635,-8.254524,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+49,831,568,140.331443,-8.229981,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+50,336,1455,140.411777,-8.185317,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+51,995,905,140.361964,-8.244779,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+52,526,467,140.322295,-8.202461,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+53,609,457,140.32139,-8.20995,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+54,494,556,140.330356,-8.199574,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+55,944,961,140.367036,-8.240177,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+56,640,403,140.316499,-8.212747,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+57,583,417,140.317767,-8.207604,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+58,505,444,140.320212,-8.200566,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+59,668,377,140.314144,-8.215274,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+60,302,1432,140.409694,-8.18225,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+61,1371,334,140.31025,-8.278706,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+62,1446,714,140.344666,-8.285473,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+63,636,920,140.363323,-8.212386,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+64,730,568,140.331443,-8.220868,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+65,260,1248,140.393029,-8.17846,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+66,1469,543,140.329179,-8.287548,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+67,708,897,140.36124,-8.218883,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+68,270,1463,140.412502,-8.179362,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+69,794,583,140.332801,-8.226643,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+70,669,1076,140.377452,-8.215364,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+71,1475,121,140.290959,-8.28809,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+72,1477,1339,140.401271,-8.28827,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+73,223,1459,140.412139,-8.175121,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+74,789,102,140.289238,-8.226192,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+75,333,1236,140.391943,-8.185047,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+76,1216,190,140.297208,-8.26472,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+77,1461,1324,140.399913,-8.286826,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+78,1198,1162,140.38524,-8.263096,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+79,642,1047,140.374825,-8.212928,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+80,294,1413,140.407973,-8.181528,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+81,502,469,140.322477,-8.200296,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+82,509,544,140.329269,-8.200927,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+83,634,1065,140.376455,-8.212206,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+84,708,876,140.359338,-8.218883,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+85,1324,307,140.307804,-8.274465,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+86,1072,756,140.34847,-8.251727,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+87,359,1481,140.414132,-8.187393,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+88,1374,1304,140.398101,-8.278976,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+89,609,1150,140.384154,-8.20995,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+90,843,599,140.33425,-8.231064,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+91,623,1049,140.375006,-8.211213,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+92,932,908,140.362236,-8.239095,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+93,630,465,140.322114,-8.211845,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+94,252,1227,140.391127,-8.177738,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+95,689,778,140.350462,-8.217169,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+96,793,558,140.330537,-8.226553,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+97,1141,1187,140.387505,-8.257953,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+98,1225,1174,140.386327,-8.265532,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+99,1079,864,140.358251,-8.252358,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+100,1456,294,140.306627,-8.286375,1,Bukaan Lahan,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+101,1508,524,140.327458,-8.291067,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+102,724,1253,140.393482,-8.220327,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+103,1101,380,140.314416,-8.254343,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+104,1472,1070,140.376908,-8.287819,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+105,900,1016,140.372017,-8.236207,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+106,313,437,140.319578,-8.183242,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+107,1189,1223,140.390765,-8.262284,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+108,499,708,140.344122,-8.200025,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+109,565,493,140.32465,-8.20598,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+110,69,455,140.321209,-8.161226,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+111,608,57,140.285162,-8.20986,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+112,1410,1090,140.37872,-8.282225,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+113,1526,1023,140.372651,-8.292691,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+114,1396,1375,140.404532,-8.280961,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+115,223,372,140.313691,-8.175121,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+116,847,1024,140.372742,-8.231425,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+117,1503,232,140.301012,-8.290616,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+118,1407,1192,140.387958,-8.281954,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+119,778,1047,140.374825,-8.225199,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+120,998,810,140.35336,-8.24505,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+121,1003,1517,140.417392,-8.245501,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+122,350,505,140.325737,-8.186581,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+123,1250,1110,140.380531,-8.267788,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+124,377,343,140.311065,-8.189017,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+125,1529,1142,140.383429,-8.292962,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+126,595,127,140.291502,-8.208687,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+127,1424,884,140.360062,-8.283488,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+128,1342,1116,140.381074,-8.276089,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+129,1349,1436,140.410056,-8.276721,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+130,699,547,140.329541,-8.218071,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+131,927,1433,140.409785,-8.238643,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+132,1456,970,140.367851,-8.286375,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+133,1422,730,140.346115,-8.283307,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+134,455,449,140.320665,-8.196055,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+135,189,741,140.347111,-8.172054,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+136,625,1493,140.415219,-8.211394,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+137,1259,1020,140.37238,-8.2686,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+138,1377,1132,140.382523,-8.279247,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+139,650,288,140.306084,-8.21365,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+140,1339,1184,140.387233,-8.275818,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+141,1138,1509,140.416668,-8.257682,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+142,420,580,140.33253,-8.192897,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+143,391,689,140.342402,-8.19028,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+144,687,731,140.346205,-8.216988,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+145,1439,1046,140.374735,-8.284841,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+146,1335,1385,140.405437,-8.275457,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+147,295,796,140.352092,-8.181618,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+148,776,1407,140.40743,-8.225019,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+149,558,320,140.308982,-8.205348,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+150,60,946,140.365678,-8.160414,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+151,687,1295,140.397286,-8.216988,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+152,1281,1159,140.384969,-8.270585,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+153,447,307,140.307804,-8.195333,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+154,469,682,140.341768,-8.197318,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+155,287,235,140.301284,-8.180896,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+156,1384,978,140.368576,-8.279879,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+157,680,684,140.341949,-8.216357,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+158,90,1520,140.417664,-8.163121,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+159,820,775,140.350191,-8.228989,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+160,821,657,140.339503,-8.229079,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+161,716,330,140.309888,-8.219605,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+162,64,534,140.328364,-8.160775,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+163,743,963,140.367217,-8.222041,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+164,1410,1308,140.398463,-8.282225,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+165,524,310,140.308076,-8.202281,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+166,907,1463,140.412502,-8.236839,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+167,1208,1467,140.412864,-8.263998,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+168,1279,1333,140.400728,-8.270404,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+169,965,1174,140.386327,-8.242072,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+170,1078,407,140.316861,-8.252268,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+171,751,1380,140.404984,-8.222763,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+172,652,1459,140.412139,-8.21383,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+173,1306,1116,140.381074,-8.272841,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+174,593,1316,140.399188,-8.208507,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+175,1413,1535,140.419022,-8.282495,0,Hutan/Savana Utuh,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+176,711,1324,140.399913,-8.219154,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+177,1366,1199,140.388592,-8.278255,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+178,791,1356,140.402811,-8.226372,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+179,1462,1220,140.390493,-8.286917,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+180,623,1533,140.418841,-8.211213,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+181,1346,1539,140.419385,-8.27645,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+182,1353,1515,140.417211,-8.277082,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+183,1387,1568,140.422011,-8.280149,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+184,1481,1230,140.391399,-8.288631,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+185,1220,651,140.33896,-8.265081,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+186,1178,1463,140.412502,-8.261291,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+187,1004,1183,140.387142,-8.245591,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+188,876,1429,140.409422,-8.234042,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+189,1331,1164,140.385422,-8.275096,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+190,1342,1184,140.387233,-8.276089,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+191,1130,1472,140.413317,-8.25696,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+192,1487,531,140.328092,-8.289172,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+193,1153,1468,140.412954,-8.259035,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+194,746,1277,140.395656,-8.222312,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+195,1335,1429,140.409422,-8.275457,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+196,1470,515,140.326643,-8.287638,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+197,632,1515,140.417211,-8.212026,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+198,1460,481,140.323563,-8.286736,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+199,951,1460,140.41223,-8.240809,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
+200,1257,1478,140.41386,-8.268419,0,Rawa Musiman/Air,Interpretasi Visual Komposit SWIR & RGB Kurik (2024 vs 2026)
