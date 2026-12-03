@@ -1,0 +1,6 @@
+Konfigurasi,Komponen,Total Luas (ha),Accuracy,Precision,F1-Score,IoU
+"Open(3x3) + Close(3x3), min=50px",442,6700.14,0.8,0.8409,0.7872,0.6491
+"Open(3x3) + Close(5x5), min=50px",341,7056.42,0.785,0.8132,0.7749,0.6325
+"Open(5x5) + Close(3x3), min=50px",415,6075.49,0.81,0.8605,0.7957,0.6607
+"Open(5x5) + Close(3x3), min=100px",257,5963.69,0.81,0.8605,0.7957,0.6607
+"Open(5x5) + Close(5x5), min=100px",216,6211.34,0.8,0.8409,0.7872,0.6491
