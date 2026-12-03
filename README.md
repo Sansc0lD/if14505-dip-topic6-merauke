@@ -5,56 +5,55 @@ Repository resmi proyek Ujian Akhir Semester mata kuliah **Pengolahan Citra Digi
 ---
 
 ## 1. Rumusan Masalah & Pertanyaan Terukur
-1. **Luas Bukaan Lahan:** Berapa total hektare ($\text{ha}$) lahan vegetasi yang dibuka di dalam AOI **Distrik Kurik, Kabupaten Merauke** antara musim kemarau 2024 dan musim kemarau 2026?
-2. **Jumlah & Sebaran Petak:** Berapa jumlah petak/bercak terpisah ($\ge 0{,}5\text{ ha}$) yang terbentuk serta bagaimana sebaran luas dan kelilingnya?
-3. **Klasifikasi Bentuk Geometris:** Berapa persen luasan bukaan lahan yang memiliki bentuk **petak beraturan/terencana** (*food estate*) dibanding **koridor jalan/kanal** dan **perubahan alami**, diukur menggunakan *Oriented Rectangularity* (`cv2.minAreaRect`), *Compactness*, *Solidity*, dan *Aspect Ratio*?
+1. **Luas Bukaan Lahan:** Berapa total hektare ($\text{ha}$) lahan vegetasi yang dibuka di dalam AOI **Distrik Kurik, Kabupaten Merauke** antara 2024 dan 2026 (`0,01 ha` per piksel $10\times 10\text{ m}$)?
+2. **Jumlah & Sebaran Petak:** Berapa jumlah petak/komponen terpisah ($\ge 1{,}0\text{ ha}$) yang terbentuk serta bagaimana sebaran luas dan kelilingnya?
+3. **Klasifikasi Bentuk Geometris:** Berapa persen luasan bukaan lahan yang memiliki bentuk **petak beraturan/terencana** (*food estate*) dibanding **koridor jalan/kanal** dan **klaster gabungan/tidak beraturan**, diukur menggunakan *Oriented Rectangularity* (`cv2.minAreaRect`), *Compactness*, *Solidity*, dan *Aspect Ratio*?
 
 ---
 
 ## 2. Wilayah Studi (AOI) & Pembagian Tugas Tim (3 Anggota)
 
-### Batas Wilayah Studi (Sesuai Aturan B.1 & C.1 Brief)
-- **AOI Utama (Proyek ini):** `data/aoi_merauke.geojson` — **Distrik Kurik, Kabupaten Merauke** (`140.280°–140.425° BT`, `-8.300°–-8.155° LS`, $\le 20 \times 20\text{ km}$, CRS `EPSG:32754`, Kemarau 2024 vs Kemarau 2026).
-- **Arsip Pembanding Non-Tumpang-Tindih:** `data/aoi_pembanding_wanam_ilwayab.geojson` — Koridor Wanam–Ilwayab (`140.000°–140.145° BT`, `-7.900°–-7.755° LS`), disimpan sebagai arsip batas wilayah pembanding agar tidak tumpang tindih dengan kelompok lain pada Topik 6.
+### Batas Wilayah Studi (Sesuai Aturan Tema & Ketentuan Akuisisi)
+- **AOI Utama (Proyek ini):** `data/aoi_merauke.geojson` — **Distrik Kurik, Kabupaten Merauke** (`140.280°–140.425° BT`, `-8.300°–-8.155° LS`, `16,01 × 16,07 km`, CRS `EPSG:32754`).
+- **Arsip Pembanding Non-Tumpang-Tindih:** `data/aoi_pembanding_wanam_ilwayab.geojson` — Koridor Wanam–Ilwayab (`140.000°–140.145° BT`, `-7.900°–-7.755° LS`).
 
-### Pembagian Tugas Tim (3 Anggota, Alokasi ~15 Jam/Orang)
-Rincian lengkap tugas, jadwal 9 hari, dan alur **paralel–linear anti-blocker** tersedia di **[PLAN_KERJA.md](PLAN_KERJA.md)**.
+### Pembagian Tugas Tim (3 Anggota, Selaras 7 Tahap Pipeline & Luaran PPTX 2026/2027)
+Rincian lengkap tugas, alur **paralel–linear**, dan checklist rubrik tersedia di **[PLAN_KERJA.md](PLAN_KERJA.md)**.
 
-| Anggota | Rincian Tugas Utama | Bagian Notebook & Deliverable |
+| Anggota | Rincian Tugas Utama | Tahap Pipeline & Deliverable |
 | :--- | :--- | :--- |
-| **Anggota 1** | Kalibrasi GeoTIFF asli Kurik, komputasi indeks (`NDVI`, `NDWI`, `MNDWI`, $\Delta\text{NDVI}$), segmentasi Otsu + eliminasi rawa/sawah tergenang, morfologi *Open–Close*, pelabelan komponen & fitur geometri (`minAreaRect`), representasi kontur & *Freeman Chain Code*, evaluasi 200 titik baseline + Bonus ML (*K-Means & Random Forest*) + Bonus UI (*Gradio*), integrasi akhir GitHub | **Bagian 5–7, 8.2, 9–10** (**Sub-CPMK 7–9**, Bonus ML & UI) |
-| **Anggota 2** | Akuisisi citra Sentinel-2 L2A asli Distrik Kurik (GEE / Copernicus Browser), verifikasi `aoi_merauke.geojson` & pengisian `metadata_scenes.csv` asli, eksekusi + analisis EDA & Pra-pemrosesan (*cloud masking `SCL`*, CLAHE vs HE, adu filter spasial PSNR), pencarian 3–5 paper referensi terakreditasi, draf metodologi data | **Bagian 1–4** (Ketentuan C.1–C.4, **Sub-CPMK 2–6**, 3–5 paper) |
-| **Anggota 3** | Pelabelan manual **200 titik baseline** (`baseline_200_titik.csv`) + cara pembuatan & keterbatasan, audit atribusi wajib seluruh gambar (`Contains modified Copernicus Sentinel data 2026`), penyusunan **Laporan Tertulis PDF (4–6 halaman, Nunito 11, spasi 1)** & **Slide Presentasi**, finalisasi `README.md` & pengelolaan Google Drive pengumpulan | **Bagian 8.1** (Ketentuan C.5–C.7), Laporan PDF, Slide & Drive |
-
-### Ringkasan Alur Paralel & Linear (Anti-Blocker)
-1. **Fase 1 — Paralel (28–29 Nov):** Anggota 2 mengekspor GeoTIFF asli Kurik + `metadata_scenes.csv`; bersamaan Anggota 1 menyiapkan Colab (`rasterio`, `gradio`) & kalibrasi; Anggota 3 menyiapkan template Laporan PDF (Nunito 11), kerangka Slide, dan menulis Bab Latar Belakang.
-2. **Handoff 1 $\rightarrow$ Fase 2 (30 Nov – 1 Des):** Begitu `.tif` asli masuk Drive, Anggota 2 langsung menjalankan Bagian 1–3 untuk mengirim citra **RGB & SWIR** ke Anggota 3 (**Handoff 2**) agar digitasi 200 titik langsung berjalan, sementara Anggota 1 mengkalibrasi Bagian 5–7 dan Anggota 2 menyelesaikan Bagian 4 + 3–5 paper.
-3. **Handoff 3 $\rightarrow$ Fase 3–4 (2–7 Des):** Anggota 3 menyerahkan `baseline_200_titik.csv` ke Anggota 1 untuk Bagian 8–10; seluruh grafik `fig01–fig07` & angka final masuk ke Laporan PDF, Slide, `README.md`, Google Drive, lalu gladi resik presentasi & Q&A individu.
+| **Anggota 1** | Pemrosesan & segmentasi dua metode (`Otsu ΔNDVI` vs `Otsu SWIR/BSI + Non-Rawa`, dengan **Otsu ditulis dari definisi** & dicocokkan ke `skimage`), uji sensitivitas morfologi, fitur bentuk (`minAreaRect`), kontur + **Kode Rantai Freeman dari definisi** & dicocokkan ke `cv2.arcLength`, peta berlegenda + skala + atribusi, evaluasi 200 titik + **Model ML (*Spatial Block Split 4 Kuadran*)**, penelusuran galat & kasus gagal, demo interaktif opsional, serta integrasi akhir Git | **Bagian 5–7, 8.2, 9–10** (**Tahap 4–7 & Poin Tambahan ML**) |
+| **Anggota 2** | Akuisisi citra asli Sentinel-2 L2A **Distrik Kurik** (2024 & 2026), berkas AOI (`aoi_merauke.geojson`) & tabel scene (`metadata_scenes.csv`), eksplorasi dataset (statistik, histogram, RGB & SWIR), prapemrosesan (*cloud masking `SCL`*, CLAHE vs HE, adu filter spasial PSNR), serta 5 paper referensi gaya Harvard | **Bagian 1–4** (**Tahap 1–3**, `docs/draf_anggota2_metodologi_dan_referensi.md`) |
+| **Anggota 3** | Pelabelan manual **200 titik kebenaran dasar** (`baseline_200_titik.csv`) + cara pembuatan & keterbatasan, audit atribusi seluruh gambar, penyusunan **Laporan Teknis (maks. 15 halaman, pustaka gaya Harvard, lampiran tabel scene, log kontribusi & pengungkapan alat bantu AI)**, **Slide Presentasi Akhir**, finalisasi `README.md` & Google Drive | **Bagian 8.1** (Ketentuan C.5–C.7), Laporan Teknis, Slide & Drive |
 
 ---
 
 ## 3. Struktur Folder & Berkas Proyek
 ```text
 if14505-dip-topic6-merauke/
-├── Pipeline_Topik6_FoodEstate_Merauke.ipynb       # Notebook pipeline end-to-end + Bonus ML & Bonus UI Gradio
-├── PLAN_KERJA.md                                  # Rencana kerja 9 hari, alur paralel-linear & checklist rubrik
+├── Pipeline_Topik6_FoodEstate_Merauke.ipynb       # Notebook utama (Tahap 1-7, Verifikasi 2 Algoritma Inti, ML Spatial Split)
+├── PLAN_KERJA.md                                  # Rencana kerja paralel-linear, jadwal & checklist rubrik 2026/2027
 ├── README.md
 ├── .gitignore
+├── docs/
+│   └── draf_anggota2_metodologi_dan_referensi.md  # Draf Akuisisi, EDA, Prapemrosesan & 5 Paper Jurnal
 ├── data/
 │   ├── aoi_merauke.geojson                        # Batas georeferensi AOI Utama (Distrik Kurik, Merauke)
 │   ├── aoi_pembanding_wanam_ilwayab.geojson       # Arsip batas wilayah pembanding (Wanam-Ilwayab)
-│   ├── metadata_scenes.csv                        # Template tabel informasi scene Sentinel-2 Kurik (Ketentuan C.3)
-│   └── baseline_200_titik.csv                     # 200 titik ground truth berlabel (100 positif, 100 negatif)
+│   ├── metadata_scenes.csv                        # Tabel informasi scene Sentinel-2 Kurik (Ketentuan C.3)
+│   └── baseline_200_titik.csv                     # 200 titik kebenaran dasar manual (100 positif, 100 negatif)
 └── outputs/
     ├── fig01_eda_komposit_dan_histogram.png
     ├── fig02_preprocessing_kontras_dan_filter.png
     ├── fig03_peta_indeks_ndvi_ndwi.png
     ├── fig04_segmentasi_otsu_dan_morfologi.png
-    ├── fig05_representasi_kontur_dan_bentuk.png
-    ├── fig06_evaluasi_baseline_dan_ml.png
-    ├── fig07_pratinjau_ui_bonus.png               # Verifikasi pratinjau Bonus UI Gradio (Bagian 10)
+    ├── fig05_representasi_kontur_dan_bentuk.png   # Peta hasil berlegenda, skala (2 km), arah Utara & atribusi
+    ├── fig06_evaluasi_baseline_dan_ml.png         # Confusion Matrix & Perbandingan Metrik (Spatial Block Split)
+    ├── fig07_pratinjau_ui_bonus.png               # Pratinjau demo interaktif opsional (Bagian 10)
+    ├── handoff_{rgb,swir}_{2024,2026}_kurik.png   # Citra handoff resolusi penuh untuk interpretasi baseline
     ├── tabel_eda_statistik.csv
     ├── tabel_perbandingan_filter_spasial.csv
+    ├── tabel_uji_sensitivitas_parameter.csv
     ├── tabel_fitur_petak_merauke.csv
     ├── tabel_ringkasan_bentuk_petak.csv
     └── tabel_evaluasi_komparasi_ml.csv
@@ -62,84 +61,55 @@ if14505-dip-topic6-merauke/
 
 ---
 
-## 4. Dokumentasi Scene Sentinel-2 L2A — Distrik Kurik (Template Ketentuan C.3)
-Tabel ini tersimpan di `data/metadata_scenes.csv`. **Perbarui `product_id`, tanggal, jam UTC, dan `%` awan aktual** setelah Anggota 2 mengekspor GeoTIFF asli dari Copernicus Browser / Google Earth Engine:
+## 4. Dokumentasi Scene Sentinel-2 L2A — Distrik Kurik (Aktual, Ketentuan C.3)
+Tersimpan di `data/metadata_scenes.csv` (diekspor via STAC Copernicus / AWS Earth Search, `DN_OFFSET = 0.0`):
 
-| Tahun | Misi | Product ID (Template) | Tanggal & Jam (UTC) | Level | % Awan AOI | Kanal | Resolusi | CRS |
+| Tahun | Misi | Product ID Aktual | Tanggal & Jam (UTC) | Level | % Awan AOI | Kanal | Resolusi | CRS |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2024 | Sentinel-2A | `S2A_MSIL2A_20240914T005711_N0511_R116_T54LWL_20240914T031522` | `2024-09-14 00:57:11` | Level-2A | `1.82%` | `B02,B03,B04,B08,B11,SCL` | 10 m | `EPSG:32754` |
-| 2026 | Sentinel-2B | `S2B_MSIL2A_20260919T005709_N0511_R116_T54LWL_20260919T031205` | `2026-09-19 00:57:09` | Level-2A | `2.14%` | `B02,B03,B04,B08,B11,SCL` | 10 m | `EPSG:32754` |
+| 2024 | Sentinel-2B | `S2B_MSIL2A_20240620T005709_N0510_R002_T54LVR_20240620T021357` | `2024-06-20 00:59:34` | Level-2A | `0.06%` | `B02,B03,B04,B08,B11,SCL` | 10 m | `EPSG:32754` |
+| 2026 | Sentinel-2B | `S2B_MSIL2A_20260908T005709_N0512_R002_T54LVR_20260908T023545` | `2026-09-08 00:59:29` | Level-2A | `0.00%` | `B02,B03,B04,B08,B11,SCL` | 10 m | `EPSG:32754` |
 
 ---
 
-## 5. Cara Menjalankan Notebook, Citra Satelit Asli & Bonus UI Gradio
+## 5. Reprodusibilitas: Cara Menjalankan, Versi Pustaka & Benih Acak (Slide 17)
 
-### A. Menjalankan Langsung di Google Colab / Lokal
-1. Buka `Pipeline_Topik6_FoodEstate_Merauke.ipynb` di **Google Colab** (bisa lewat *File $\rightarrow$ Open notebook $\rightarrow$ GitHub*) atau **VS Code / Jupyter**.
-2. Jalankan seluruh sel (*Run All*). Jika berkas `S2_2024_Kurik_10m.tif` dan `S2_2026_Kurik_10m.tif` belum ada di folder `data/`, notebook otomatis menjalankan mode `simulasi_realistis` berbasis fisika reflektans Sentinel-2 L2A.
-3. Untuk demo **Bonus UI Sederhana (Gradio)** di Google Colab, pasang `!pip install -q gradio` lalu ubah `LAUNCH_GRADIO = True` pada **Bagian 10**.
+### A. Versi Pustaka & Benih Acak (*Random Seed*)
+Eksekusi terverifikasi pada environment berikut dengan **benih acak terkunci `SEED_ACAK = 2026`**:
+- `Python`: `3.13.7`
+- `NumPy`: `2.3.3`
+- `OpenCV`: `5.0.0`
+- `Pandas`: `2.3.3`
+- `Matplotlib`: `3.10.6`
+- `Scikit-learn`: `1.8.0`
+- `Rasterio`: `1.5.2`
+- `Scikit-image`: `0.26.0`
 
-### B. Beralih ke Citra Satelit Sentinel-2 Asli Distrik Kurik (`SUMBER_DATA = 'geotiff'`)
-1. Ekspor potongan AOI Distrik Kurik dari **Google Earth Engine** (skrip di bawah) atau **Copernicus Browser** (tab *Analytical*, GeoTIFF 16-bit, kanal `B02, B03, B04, B08, B11, SCL`, CRS `EPSG:32754`), lalu simpan sebagai `data/S2_2024_Kurik_10m.tif` dan `data/S2_2026_Kurik_10m.tif`.
-2. Perbarui `data/metadata_scenes.csv` dengan metadata scene asli, dan isi `data/baseline_200_titik.csv` berdasarkan interpretasi visual manual (100 bukaan + 100 non-bukaan).
-3. Sesuaikan `DN_OFFSET` (`0.0` untuk GEE `S2_SR_HARMONIZED` tanpa offset, atau `1000.0` untuk produk Copernicus Baseline $\ge 04.00$) dan jalankan ulang seluruh sel.
-
-<details>
-<summary>Skrip Google Earth Engine untuk Ekspor GeoTIFF Distrik Kurik (Klik untuk buka)</summary>
-
-```javascript
-var aoi = ee.Geometry.Rectangle([140.280, -8.300, 140.425, -8.155]);
-Map.centerObject(aoi, 11);
-Map.addLayer(aoi, {color: 'red'}, 'AOI Distrik Kurik, Merauke');
-
-function ambilSceneKemarauTerbaik(tahun) {
-  var col = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED')
-    .filterBounds(aoi)
-    .filterDate(tahun + '-08-01', tahun + '-10-31')
-    .filter(ee.Filter.lt('CLOUDY_PIXEL_PERCENTAGE', 15))
-    .sort('CLOUDY_PIXEL_PERCENTAGE');
-  var img = col.first();
-  print('Scene terbaik ' + tahun + ':', img.get('PRODUCT_ID'));
-  return img.select(['B2', 'B3', 'B4', 'B8', 'B11', 'SCL']).clip(aoi);
-}
-
-Export.image.toDrive({
-  image: ambilSceneKemarauTerbaik(2024).toUint16(),
-  description: 'S2_2024_Kurik_10m',
-  folder: 'if14505-dip-topic6-merauke',
-  fileNamePrefix: 'S2_2024_Kurik_10m',
-  region: aoi, scale: 10, crs: 'EPSG:32754', maxPixels: 1e9
-});
-
-Export.image.toDrive({
-  image: ambilSceneKemarauTerbaik(2026).toUint16(),
-  description: 'S2_2026_Kurik_10m',
-  folder: 'if14505-dip-topic6-merauke',
-  fileNamePrefix: 'S2_2026_Kurik_10m',
-  region: aoi, scale: 10, crs: 'EPSG:32754', maxPixels: 1e9
-});
-```
-</details>
+### B. Cara Menjalankan di Lokal maupun Google Colab
+1. **Siapkan data GeoTIFF asli:** Letakkan `S2_2024_Kurik_10m.tif` dan `S2_2026_Kurik_10m.tif` (tautan Drive di Bagian 7) ke folder `data/` (lokal atau `MyDrive/if14505-dip-topic6-merauke/data/`).
+2. **Di Google Colab:** Buka `Pipeline_Topik6_FoodEstate_Merauke.ipynb`, aktifkan `!pip install -q rasterio` pada Sel 2, ubah `PAKAI_DRIVE = True` jika memakai Google Drive, lalu jalankan *Run All* (`DN_OFFSET = 0.0` untuk produk harmonized STAC/GEE).
+3. *(Opsional demo presentasi)*: Pasang `gradio` lalu ubah `LAUNCH_GRADIO = True` pada Sel 27.
 
 ---
 
-## 6. Ringkasan Hasil Verifikasi Pipeline (Mode `simulasi_realistis`, `800 x 800 px = 6.400 ha`)
-*(Akan diperbarui dengan angka observasi lapangan setelah GeoTIFF asli Distrik Kurik dijalankan).*
-- **Total Luas Lahan Terbuka ($\ge 0{,}5\text{ ha}$):** `1.054,19 ha` pada `15` komponen terhubung (`97,81%` area bersih dari awan/bayangan `SCL`).
-- **Penyaringan Rawa Musiman:** Aturan $\text{NDVI}_{2024} > 0{,}40 \land \text{NDWI}_{2024} < 0{,}05 \land \text{MNDWI}_{2026} < 0{,}20$ menyingkirkan **`77,27 ha`** *false positive* genangan rawa musiman (`T_Otsu = 0,403`).
+## 6. Ringkasan Hasil Kalibrasi Data Asli (Mode `geotiff`, `1.607 × 1.601 px = 25.728,07 ha`)
+- **Verifikasi $\ge 2$ Algoritma Inti dari Definisi vs Pustaka:**
+  - *Otsu manual* vs `skimage.filters.threshold_otsu`: `0,34359` vs `0,34359` ($\Delta\text{NDVI}$) dan `0,29623` vs `0,29623` ($\text{B11}_{2026}$), **selisih `0,0`**.
+  - *Kode Rantai Freeman 8-arah manual* vs `cv2.arcLength` (Petak ID #214, `49,79 ha`): `3.867,18 m` vs `3.867,18 m`, **selisih `0,0000%`**.
+- **Total Luas Lahan Terbuka ($\ge 1{,}0\text{ ha}$):** `5.963,69 ha` pada `257` komponen terhubung (`99,94%` / `25.712,67 ha` area bersih `SCL`).
+- **Penyaringan Rawa & Savana Kering Musiman:** Kombinasi Otsu `B11` (`0,280`), Multi-Otsu `BSI` (`0,1235`), $\Delta\text{NDBI} > 0{,}12$, serta aturan non-rawa ($\text{NDVI}_{2024} > 0{,}35 \land \text{NDWI}_{2024} < 0{,}05 \land \text{MNDWI}_{2026} < 0{,}00$) menyaring **`2.529,62 ha`** kandidat palsu dari `Otsu ΔNDVI` (`9.553,81 ha`).
 - **Klasifikasi Bentuk Geometris (`outputs/tabel_ringkasan_bentuk_petak.csv`):**
-  - `Petak Terencana (Food Estate)`: `10` petak — `855,19 ha` (**`81,12%`**), rata-rata *Oriented Rectangularity* `0,997`.
-  - `Koridor Jalan/Kanal`: `2` koridor — `54,65 ha` (**`5,18%`**), rata-rata *Oriented Rectangularity* `0,998`.
-  - `Bukaan Tidak Beraturan/Alami`: `3` bercak — `144,35 ha` (**`13,69%`**), rata-rata *Oriented Rectangularity* `0,585`.
-- **Evaluasi Baseline (`n = 200`) & Komparasi Bonus ML (`outputs/tabel_evaluasi_komparasi_ml.csv`):**
-  - *Otsu $\Delta\text{NDVI}$ Saja (Naif)*: `Accuracy = 0,9250`, `F1 = 0,9302`, `IoU = 0,8696` (`FP = 15`).
-  - *Pipeline PCD Utama (Otsu + Eliminasi Rawa + Morfologi)*: `Accuracy = 1,0000`, `F1 = 1,0000`, `IoU = 1,0000`.
-  - *[Bonus ML] K-Means ($K=3$, fitur NDVI)*: `Accuracy = 0,9200`, `F1 = 0,9259`, `IoU = 0,8621`.
-  - *[Bonus ML] Random Forest (5-Fold CV, multi-spektral)*: `Accuracy = 1,0000`, `F1 = 1,0000`, `IoU = 1,0000`.
-- **Bonus UI Sederhana (Gradio):** Callback pratinjau telah terverifikasi pada **Bagian 10** (`outputs/fig07_pratinjau_ui_bonus.png`).
+  - `Petak Terencana (Food Estate)`: `147` petak mandiri — `439,65 ha` (**`7,37%`**), rata-rata *Oriented Rectangularity* `0,831`.
+  - `Koridor Jalan/Kanal`: `1` koridor — `3,78 ha` (**`0,06%`**), *Oriented Rectangularity* `0,785`.
+  - `Klaster Gabungan / Tidak Beraturan`: `109` komponen — `5.520,26 ha` (**`92,56%`**).
+- **Evaluasi Baseline (`n = 200`) & Poin Tambahan Model ML (Pembagian 4 Blok Wilayah, `outputs/tabel_evaluasi_komparasi_ml.csv`):**
+  - *Otsu $\Delta\text{NDVI}$ Saja (Naif)*: `Accuracy = 0,6850`, `Precision = 0,6832`, `Recall = 0,6900`, `F1 = 0,6866`, `IoU = 0,5227`.
+  - **Pipeline PCD Utama (Terkalibrasi):** **`Accuracy = 0,8100`**, **`Precision = 0,8605`**, `Recall = 0,7400`, **`F1 = 0,7957`**, **`IoU = 0,6607`**.
+  - *[Model ML] K-Means ($K=3$, SWIR/BSI)*: `Accuracy = 0,7450`, `Precision = 0,7168`, `Recall = 0,8100`, `F1 = 0,7606`, `IoU = 0,6136`.
+  - *[Model ML] Random Forest (4-Blok Wilayah `GroupKFold`)*: `Accuracy = 0,7650`, `Precision = 0,7624`, `Recall = 0,7700`, `F1 = 0,7662`, `IoU = 0,6210`.
 
 ---
 
-## 7. Atribusi Citra & Tautan Pengumpulan
-- Setiap gambar Sentinel-2 pada proyek ini mencantumkan atribusi wajib: `"Contains modified Copernicus Sentinel data 2026"`.
-- **Tautan Google Drive / Folder Pengumpulan:** *(Tempelkan link folder Google Drive kelompok setelah unggahan berkas `.tif`, Laporan PDF, dan Slide final).*
+## 7. Atribusi Citra, Etika Akademik & Tautan Data
+- Setiap citra Sentinel-2 mencantumkan atribusi wajib: `"Contains modified Copernicus Sentinel data 2026"`.
+- **Sitasi & Pengungkapan Alat Bantu AI:** Laporan teknis memakai pustaka **gaya Harvard** serta melampirkan rincian penggunaan alat bantu AI (alat, tujuan, dan bagian yang dibantu) sesuai ketentuan akademik.
+- **Tautan Data GeoTIFF & Folder Drive Pengumpulan:** *(Tempelkan link Google Drive kelompok di sini setelah seluruh berkas Laporan Teknis dan Slide diunggah).*
